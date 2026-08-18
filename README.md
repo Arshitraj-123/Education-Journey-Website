@@ -32,4 +32,11 @@ Welcome to the Education Journey Website! This is a modern, responsive React app
 
 ## 📦 Deployment
 
-This project is configured to be deployed automatically to GitHub Pages via GitHub Actions. Any push to the `main` branch will trigger a build and deployment. The live link is updated at [https://arshitraj-123.github.io/Education-Journey-Website/](https://arshitraj-123.github.io/Education-Journey-Website/).
+This project is deployed to GitHub Pages using the `gh-pages` branch. 
+
+To deploy a new version, simply run:
+```bash
+npm run deploy
+```
+
+The live link is actively hosted at: [https://arshitraj-123.github.io/Education-Journey-Website/](https://arshitraj-123.github.io/Education-Journey-Website/)
