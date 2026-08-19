@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Education-Journey-Website/',
+  base: process.env.RENDER ? '/' : '/Education-Journey-Website/',
 })
